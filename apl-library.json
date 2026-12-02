@@ -1,0 +1,18 @@
+{
+  "name": "flask_admin",
+  "version": "1.0.0",
+  "title": "مكتبة flask_admin للغة APL",
+  "description": "لوحة فلاسك. كلمات عربية للغة APL تلف حزمة flask_admin.",
+  "entry": "flask_admin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flask-admin"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_admin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_admin"
+}
