@@ -24,7 +24,7 @@ pip install flask-admin
 
 ## الكلمات اللي بتضيفها
 
-**666 عنصراً عربياً** (الدوال: 627، الثوابت: 39).
+**651 عنصراً عربياً** (الدوال: 612، الثوابت: 39).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -408,21 +408,6 @@ pip install flask-admin
 | `فلاسك_أدمن_كونتريب_فيليدمين_أساس_ملف_ادمين_يس_ين_فولدير` | `flask_admin.contrib.fileadmin.BaseFileAdmin.is_in_folder` | دالة |
 | `فلاسك_أدمن_كونتريب_فيليدمين_أساس_ملف_ستوراج` | `flask_admin.contrib.fileadmin.BaseFileStorage` | دالة |
 | `فلاسك_أدمن_كونتريب_فيليدمين_أساس_ملف_ستوراج_نورمباث` | `flask_admin.contrib.fileadmin.BaseFileStorage.normpath` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج` | `flask_admin.contrib.fileadmin.azure.AzureStorage` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_احذف_تري` | `flask_admin.contrib.fileadmin.azure.AzureStorage.delete_tree` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_احذف_ملف` | `flask_admin.contrib.fileadmin.azure.AzureStorage.delete_file` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_اقرأ_ملف` | `flask_admin.contrib.fileadmin.azure.AzureStorage.read_file` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_اكتب_ملف` | `flask_admin.contrib.fileadmin.azure.AzureStorage.write_file` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_جلب_أساس_مسار` | `flask_admin.contrib.fileadmin.azure.AzureStorage.get_base_path` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_جلب_بريدكرومبس` | `flask_admin.contrib.fileadmin.azure.AzureStorage.get_breadcrumbs` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_جلب_فيليس` | `flask_admin.contrib.fileadmin.azure.AzureStorage.get_files` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_رينام_مسار` | `flask_admin.contrib.fileadmin.azure.AzureStorage.rename_path` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_ساف_ملف` | `flask_admin.contrib.fileadmin.azure.AzureStorage.save_file` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_سيند_ملف` | `flask_admin.contrib.fileadmin.azure.AzureStorage.send_file` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_ماك_دير` | `flask_admin.contrib.fileadmin.azure.AzureStorage.make_dir` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_مسار_يكسيستس` | `flask_admin.contrib.fileadmin.azure.AzureStorage.path_exists` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ستوراج_يس_دير` | `flask_admin.contrib.fileadmin.azure.AzureStorage.is_dir` | دالة |
-| `فلاسك_أدمن_كونتريب_فيليدمين_ازور_ازور_ملف_ادمين` | `flask_admin.contrib.fileadmin.azure.AzureFileAdmin` | دالة |
 | `فلاسك_أدمن_كونتريب_فيليدمين_س_3_S_3_ستوراج` | `flask_admin.contrib.fileadmin.s3.S3Storage` | دالة |
 | `فلاسك_أدمن_كونتريب_فيليدمين_س_3_S_3_ستوراج_احذف_تري` | `flask_admin.contrib.fileadmin.s3.S3Storage.delete_tree` | دالة |
 | `فلاسك_أدمن_كونتريب_فيليدمين_س_3_S_3_ستوراج_احذف_ملف` | `flask_admin.contrib.fileadmin.s3.S3Storage.delete_file` | دالة |
